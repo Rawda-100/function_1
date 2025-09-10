@@ -1,0 +1,34 @@
+# Function 
+Age=float(input("Enter your age , please : "))
+Name=input("Enter your name , please : ")
+def human(name,age):
+    print("Wlcome : ",name,"You are",age)
+human(Name,Age)
+Year=2025
+years=int(input("WHICH year we are in ? "))
+print("You are name is",Name,"and your age is",Age,"in",years)
+for Year in range(0,10):
+    Age+=1
+    years+=1
+    Yearss=int(input("WHich year we are in ? "))
+    if Yearss==years+1:
+      print(human(Name,Age+1))
+    elif Yearss==years+2:
+      print(human(Name,Age+2))
+    elif Yearss==years+3:
+      print(human(Name,Age+3))
+    elif Yearss==years+4:
+      print(human(Name,Age+4))
+    elif Yearss==years+5:
+      print(human(Name,Age+5))
+    elif Yearss==years+6:
+      print(human(Name,Age+6))
+    elif Yearss==years+7:
+      print(human(Name,Age+7))
+    elif Yearss==years+8:
+      print(human(Name,Age+8))
+    elif Yearss==years+9:
+      print(human(Name,Age+9))
+    elif Yearss==years+10:
+      print(human(Name,Age+10))
+      break
